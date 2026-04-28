@@ -1,0 +1,110 @@
+.profile-page {
+  padding: 36px;
+  max-width: 900px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 40px;
+  padding: 28px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+}
+
+.profile-avatar-lg {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #4f9cf9, #a78bfa);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 800;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-size: 26px;
+  font-weight: 800;
+  color: #e2e8f0;
+  margin: 0 0 8px;
+}
+
+.profile-role-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+.profile-role-badge.admin { background: rgba(167,139,250,0.2); color: #a78bfa; }
+.profile-role-badge.user  { background: rgba(79,156,249,0.2); color: #4f9cf9; }
+
+.profile-account {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #475569;
+  font-family: 'Space Mono', monospace;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.profile-section {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.profile-section-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 20px;
+}
+
+.profile-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  gap: 12px;
+}
+.profile-row:last-child { border-bottom: none; }
+
+.profile-row-label {
+  font-size: 13px;
+  color: #475569;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.profile-row-value {
+  font-size: 14px;
+  color: #e2e8f0;
+  font-weight: 600;
+  text-align: right;
+}
+
+.mono { font-family: 'Space Mono', monospace; font-size: 12px; }
+
+@keyframes skeleton-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
